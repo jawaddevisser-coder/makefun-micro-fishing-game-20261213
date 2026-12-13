@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Tide — a dusk fishing game</title>
+<style>
+  html,body{margin:0;padding:0;background:#07181d;height:100%;overflow:hidden}
+  #stage{display:flex;align-items:center;justify-content:center;height:100vh;background:radial-gradient(1200px 600px at 50% 30%,#12333b,#07181d)}
+  canvas{width:min(100vw,177.78vh);height:auto;aspect-ratio:16/9;display:block;box-shadow:0 24px 80px rgba(0,0,0,.55);touch-action:none}
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game" width="1280" height="720" aria-label="Lantern Tide fishing game"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
